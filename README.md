@@ -62,6 +62,6 @@ I build modern web products, AI-powered tools, and full-stack applications. I en
 
 ## Connect
 
-[![Portfolio](https://img.shields.io/badge/-Portfolio-111111?style=flat-square&logo=google-chrome&logoColor=white)](https://bio.link/muteeb28)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-111111?style=flat-square&logo=google-chrome&logoColor=white)](https://www.jobflix.in/mentor/muteebmasoodi)
 [![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com/MasoodiMuteeb)
 [![Email](https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:muteebmasoodi28@gmail.com)
