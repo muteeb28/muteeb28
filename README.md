@@ -1,6 +1,6 @@
 # Hi, I'm Muteeb 👋
 
-📍 **India** | 💻 **Full-Stack Developer** | 🚀 **Always Building**
+📍 **Remote** | 📦 **Product Manager** | 💻 **Full-Stack Developer** | 🚀 **Always Building**
 
 I build modern web products, AI-powered tools, and full-stack applications. I enjoy turning ideas into fast, practical experiences across the browser.
 
